@@ -1,0 +1,23 @@
+[project]
+name = "motor-claims-intelligence"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "mikemugo59@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "liac-arff>=2.5.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "polars>=2.2.0",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
